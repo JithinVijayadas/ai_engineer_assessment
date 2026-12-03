@@ -1,0 +1,704 @@
+[
+  {
+    "document_id": "VISIT_001",
+    "source_path": "visit_summaries/VISIT_001.md",
+    "overall_status": "compliant",
+    "results": [
+      {
+        "standard_id": "S01",
+        "name": "Chief complaint",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Cough and sore throat for four days."
+        ],
+        "evidence_verified": true,
+        "explanation": "The reason for the visit is clearly documented."
+      },
+      {
+        "standard_id": "S02",
+        "name": "History of present illness",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Dry cough began four days ago, with sore throat and mild fatigue. Symptoms are gradually improving. Patient denies shortness of breath and chest pain."
+        ],
+        "evidence_verified": true,
+        "explanation": "Onset, symptoms, progression and pertinent negatives are documented."
+      },
+      {
+        "standard_id": "S03",
+        "name": "Relevant medical history",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "History of seasonal allergic rhinitis. No prior surgeries reported."
+        ],
+        "evidence_verified": true,
+        "explanation": "Relevant past medical and surgical history is documented."
+      },
+      {
+        "standard_id": "S04",
+        "name": "Allergies",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "No known drug allergies reported."
+        ],
+        "evidence_verified": true,
+        "explanation": "Allergy status is explicitly documented."
+      },
+      {
+        "standard_id": "S05",
+        "name": "Physical examination",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Temperature 37.1 °C. Throat mildly erythematous. Lungs clear to auscultation."
+        ],
+        "evidence_verified": true,
+        "explanation": "Relevant examination findings are documented."
+      },
+      {
+        "standard_id": "S06",
+        "name": "Assessment / diagnosis",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Acute upper respiratory tract infection."
+        ],
+        "evidence_verified": true,
+        "explanation": "The clinician's assessment is clearly stated."
+      },
+      {
+        "standard_id": "S07",
+        "name": "Treatment / management plan",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Supportive care, fluids, and rest. No antibiotic treatment indicated in this visit note."
+        ],
+        "evidence_verified": true,
+        "explanation": "A management plan with advice is documented."
+      },
+      {
+        "standard_id": "S08",
+        "name": "Medication details",
+        "mandatory": false,
+        "status": "not_applicable",
+        "evidence": [
+          "No medication prescribed."
+        ],
+        "evidence_verified": true,
+        "explanation": "No medication was prescribed or changed."
+      },
+      {
+        "standard_id": "S09",
+        "name": "Follow-up / safety-netting",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Return for reassessment if symptoms worsen or do not improve within one week; seek urgent care for breathing difficulty."
+        ],
+        "evidence_verified": true,
+        "explanation": "Follow-up timing and safety-netting advice are documented."
+      },
+      {
+        "standard_id": "S10",
+        "name": "Internal consistency",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": null,
+        "evidence_verified": null,
+        "explanation": "No material contradictions were found between sections; the plan and medication sections are consistent."
+      }
+    ],
+    "model": "claude-opus-5-5",
+    "warnings": []
+  },
+  {
+    "document_id": "VISIT_002",
+    "source_path": "visit_summaries/VISIT_002.md",
+    "overall_status": "non_compliant",
+    "results": [
+      {
+        "standard_id": "S01",
+        "name": "Chief complaint",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Painful urination for two days."
+        ],
+        "evidence_verified": true,
+        "explanation": "The main concern of painful urination is clearly documented."
+      },
+      {
+        "standard_id": "S02",
+        "name": "History of present illness",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Reports burning during urination and increased urinary frequency since yesterday. No flank pain reported."
+        ],
+        "evidence_verified": true,
+        "explanation": "Symptoms, onset and a pertinent negative are documented. The onset wording differs slightly from the chief complaint ('two days' vs 'since yesterday'), which may be minor imprecision."
+      },
+      {
+        "standard_id": "S03",
+        "name": "Relevant medical history",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Type 2 diabetes."
+        ],
+        "evidence_verified": true,
+        "explanation": "Relevant past medical history is documented."
+      },
+      {
+        "standard_id": "S04",
+        "name": "Allergies",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "No known allergies."
+        ],
+        "evidence_verified": true,
+        "explanation": "Allergy status is explicitly documented."
+      },
+      {
+        "standard_id": "S05",
+        "name": "Physical examination",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Abdomen soft and non-tender.",
+          "No costovertebral angle tenderness documented."
+        ],
+        "evidence_verified": true,
+        "explanation": "Relevant examination findings are recorded. The phrase 'No costovertebral angle tenderness documented' is ambiguous about whether this was examined and found absent."
+      },
+      {
+        "standard_id": "S06",
+        "name": "Assessment / diagnosis",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Suspected uncomplicated urinary tract infection."
+        ],
+        "evidence_verified": true,
+        "explanation": "A clear working assessment is documented."
+      },
+      {
+        "standard_id": "S07",
+        "name": "Treatment / management plan",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Urine sample requested for laboratory testing. Start treatment after results are reviewed."
+        ],
+        "evidence_verified": true,
+        "explanation": "A management plan with testing and treatment timing is documented. It conflicts with the medication section; see S10."
+      },
+      {
+        "standard_id": "S08",
+        "name": "Medication details",
+        "mandatory": false,
+        "status": "partially_compliant",
+        "evidence": [
+          "Nitrofurantoin prescribed."
+        ],
+        "evidence_verified": true,
+        "explanation": "The medication name is documented, but dose, route, frequency and duration are missing."
+      },
+      {
+        "standard_id": "S09",
+        "name": "Follow-up / safety-netting",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Clinic will contact the patient with test results. Seek care sooner if fever, vomiting, or worsening pain develops."
+        ],
+        "evidence_verified": true,
+        "explanation": "Follow-up arrangements and safety-netting advice are documented."
+      },
+      {
+        "standard_id": "S10",
+        "name": "Internal consistency",
+        "mandatory": true,
+        "status": "non_compliant",
+        "evidence": [
+          "Start treatment after results are reviewed.",
+          "Nitrofurantoin prescribed."
+        ],
+        "evidence_verified": true,
+        "explanation": "The plan says to start treatment only after results are reviewed. The medication section states nitrofurantoin has already been prescribed. It is unclear whether treatment was started at this visit."
+      }
+    ],
+    "model": "claude-opus-5-5",
+    "warnings": []
+  },
+  {
+    "document_id": "VISIT_003",
+    "source_path": "visit_summaries/VISIT_003.md",
+    "overall_status": "non_compliant",
+    "results": [
+      {
+        "standard_id": "S01",
+        "name": "Chief complaint",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Headache."
+        ],
+        "evidence_verified": true,
+        "explanation": "The chief complaint of headache is documented."
+      },
+      {
+        "standard_id": "S02",
+        "name": "History of present illness",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Headache started this morning. Patient describes a mild pressure-like sensation."
+        ],
+        "evidence_verified": true,
+        "explanation": "Onset and character of the headache are documented, which is an adequate history for this presentation."
+      },
+      {
+        "standard_id": "S03",
+        "name": "Relevant medical history",
+        "mandatory": true,
+        "status": "non_compliant",
+        "evidence": null,
+        "evidence_verified": null,
+        "explanation": "No past medical or surgical history is documented, and there is no statement that no relevant history was reported."
+      },
+      {
+        "standard_id": "S04",
+        "name": "Allergies",
+        "mandatory": true,
+        "status": "non_compliant",
+        "evidence": null,
+        "evidence_verified": null,
+        "explanation": "Allergy status is not documented."
+      },
+      {
+        "standard_id": "S05",
+        "name": "Physical examination",
+        "mandatory": true,
+        "status": "non_compliant",
+        "evidence": null,
+        "evidence_verified": null,
+        "explanation": "No examination findings are documented, and there is no statement that an examination was not performed or why."
+      },
+      {
+        "standard_id": "S06",
+        "name": "Assessment / diagnosis",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Headache, unspecified."
+        ],
+        "evidence_verified": true,
+        "explanation": "An assessment is clearly documented."
+      },
+      {
+        "standard_id": "S07",
+        "name": "Treatment / management plan",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Encourage hydration and rest."
+        ],
+        "evidence_verified": true,
+        "explanation": "A management plan of hydration and rest is documented."
+      },
+      {
+        "standard_id": "S08",
+        "name": "Medication details",
+        "mandatory": false,
+        "status": "not_applicable",
+        "evidence": null,
+        "evidence_verified": null,
+        "explanation": "No medication is prescribed or changed."
+      },
+      {
+        "standard_id": "S09",
+        "name": "Follow-up / safety-netting",
+        "mandatory": true,
+        "status": "non_compliant",
+        "evidence": null,
+        "evidence_verified": null,
+        "explanation": "No follow-up arrangements or safety-netting advice are documented, and there is no statement that follow-up is not required."
+      },
+      {
+        "standard_id": "S10",
+        "name": "Internal consistency",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": null,
+        "evidence_verified": null,
+        "explanation": "No material contradictions between sections were identified."
+      }
+    ],
+    "model": "claude-opus-5-5",
+    "warnings": []
+  },
+  {
+    "document_id": "VISIT_004",
+    "source_path": "visit_summaries/VISIT_004.md",
+    "overall_status": "non_compliant",
+    "results": [
+      {
+        "standard_id": "S01",
+        "name": "Chief complaint",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Fever and body aches."
+        ],
+        "evidence_verified": true,
+        "explanation": "The reason for the visit is clearly documented."
+      },
+      {
+        "standard_id": "S02",
+        "name": "History of present illness",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Patient reports fever up to 38.5 °C since yesterday and chills."
+        ],
+        "evidence_verified": true,
+        "explanation": "Onset, severity and associated symptoms are documented. The conflict with the review of systems is addressed under S10."
+      },
+      {
+        "standard_id": "S03",
+        "name": "Relevant medical history",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Asthma."
+        ],
+        "evidence_verified": true,
+        "explanation": "Relevant past medical history is documented."
+      },
+      {
+        "standard_id": "S04",
+        "name": "Allergies",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "No known allergies reported."
+        ],
+        "evidence_verified": true,
+        "explanation": "Allergy status is explicitly documented."
+      },
+      {
+        "standard_id": "S05",
+        "name": "Physical examination",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Temperature 38.2 °C. No respiratory distress noted."
+        ],
+        "evidence_verified": true,
+        "explanation": "Relevant examination findings are documented."
+      },
+      {
+        "standard_id": "S06",
+        "name": "Assessment / diagnosis",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Acute viral syndrome."
+        ],
+        "evidence_verified": true,
+        "explanation": "The clinician's assessment is clearly stated."
+      },
+      {
+        "standard_id": "S07",
+        "name": "Treatment / management plan",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Supportive care and oral fluids."
+        ],
+        "evidence_verified": true,
+        "explanation": "A management plan is documented."
+      },
+      {
+        "standard_id": "S08",
+        "name": "Medication details",
+        "mandatory": false,
+        "status": "not_applicable",
+        "evidence": [
+          "No medication prescribed."
+        ],
+        "evidence_verified": true,
+        "explanation": "No medication was prescribed or changed."
+      },
+      {
+        "standard_id": "S09",
+        "name": "Follow-up / safety-netting",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Follow up with the clinic if symptoms persist beyond three days; seek urgent care for breathing difficulty."
+        ],
+        "evidence_verified": true,
+        "explanation": "Follow-up timing and safety-netting advice are documented."
+      },
+      {
+        "standard_id": "S10",
+        "name": "Internal consistency",
+        "mandatory": true,
+        "status": "non_compliant",
+        "evidence": [
+          "Patient reports fever up to 38.5 °C since yesterday and chills.",
+          "Patient denies fever and chills."
+        ],
+        "evidence_verified": true,
+        "explanation": "The history of present illness says the patient reports fever and chills, but the review of systems says the patient denies them. The examination also records a temperature of 38.2 °C. This is a material contradiction between sections."
+      }
+    ],
+    "model": "claude-opus-5-5",
+    "warnings": []
+  },
+  {
+    "document_id": "VISIT_005",
+    "source_path": "visit_summaries/VISIT_005.md",
+    "overall_status": "compliant",
+    "results": [
+      {
+        "standard_id": "S01",
+        "name": "Chief complaint",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Review of a skin rash on the left forearm."
+        ],
+        "evidence_verified": true,
+        "explanation": "The reason for the visit is clearly documented."
+      },
+      {
+        "standard_id": "S02",
+        "name": "History of present illness",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Rash appeared five days ago after gardening. It is mildly itchy and has not spread. No fever."
+        ],
+        "evidence_verified": true,
+        "explanation": "The history documents onset, duration, a likely trigger, symptoms, progression and a pertinent negative."
+      },
+      {
+        "standard_id": "S03",
+        "name": "Relevant medical history",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Patient reports no significant medical or surgical history."
+        ],
+        "evidence_verified": true,
+        "explanation": "There is an explicit statement that no relevant history was reported."
+      },
+      {
+        "standard_id": "S04",
+        "name": "Allergies",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "No known allergies reported."
+        ],
+        "evidence_verified": true,
+        "explanation": "Allergy status is explicitly documented."
+      },
+      {
+        "standard_id": "S05",
+        "name": "Physical examination",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "A small, localized red patch is present on the left forearm. No discharge or surrounding swelling."
+        ],
+        "evidence_verified": true,
+        "explanation": "Relevant examination findings are documented."
+      },
+      {
+        "standard_id": "S06",
+        "name": "Assessment / diagnosis",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Localized contact dermatitis."
+        ],
+        "evidence_verified": true,
+        "explanation": "A clear assessment is documented under the Impression heading."
+      },
+      {
+        "standard_id": "S07",
+        "name": "Treatment / management plan",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Avoid the suspected trigger; use a cool compress. No prescription issued."
+        ],
+        "evidence_verified": true,
+        "explanation": "The management plan includes advice and clearly states that no prescription was issued."
+      },
+      {
+        "standard_id": "S08",
+        "name": "Medication details",
+        "mandatory": false,
+        "status": "not_applicable",
+        "evidence": [
+          "No prescription issued."
+        ],
+        "evidence_verified": true,
+        "explanation": "No medication was prescribed or changed."
+      },
+      {
+        "standard_id": "S09",
+        "name": "Follow-up / safety-netting",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Arrange a review if the rash spreads or has not improved in seven days."
+        ],
+        "evidence_verified": true,
+        "explanation": "Safety-netting advice with specific triggers and a timeframe is documented."
+      },
+      {
+        "standard_id": "S10",
+        "name": "Internal consistency",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": null,
+        "evidence_verified": null,
+        "explanation": "No material contradictions between sections were identified."
+      }
+    ],
+    "model": "claude-opus-5-5",
+    "warnings": []
+  },
+  {
+    "document_id": "VISIT_006",
+    "source_path": "visit_summaries/VISIT_006.md",
+    "overall_status": "non_compliant",
+    "results": [
+      {
+        "standard_id": "S01",
+        "name": "Chief complaint",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Intermittent lower back discomfort for three weeks."
+        ],
+        "evidence_verified": true,
+        "explanation": "The main concern is clearly documented."
+      },
+      {
+        "standard_id": "S02",
+        "name": "History of present illness",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Dull lower back discomfort, worse after prolonged sitting. No leg weakness reported.",
+          "Intermittent lower back discomfort for three weeks."
+        ],
+        "evidence_verified": true,
+        "explanation": "The history documents duration, character, an aggravating factor and a relevant negative."
+      },
+      {
+        "standard_id": "S03",
+        "name": "Relevant medical history",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "No relevant medical history reported."
+        ],
+        "evidence_verified": true,
+        "explanation": "The note explicitly states that no relevant history was reported."
+      },
+      {
+        "standard_id": "S04",
+        "name": "Allergies",
+        "mandatory": true,
+        "status": "non_compliant",
+        "evidence": [
+          "Allergy status not recorded."
+        ],
+        "evidence_verified": true,
+        "explanation": "The note explicitly states that allergy status was not recorded."
+      },
+      {
+        "standard_id": "S05",
+        "name": "Physical examination",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Examination deferred; patient was unable to remain for the examination."
+        ],
+        "evidence_verified": true,
+        "explanation": "The note explicitly states that the examination was deferred and gives a reason."
+      },
+      {
+        "standard_id": "S06",
+        "name": "Assessment / diagnosis",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": [
+          "Mechanical lower back pain is considered."
+        ],
+        "evidence_verified": true,
+        "explanation": "A working assessment is documented, although it is phrased tentatively."
+      },
+      {
+        "standard_id": "S07",
+        "name": "Treatment / management plan",
+        "mandatory": true,
+        "status": "partially_compliant",
+        "evidence": [
+          "Imaging may be considered.",
+          "Patient advised to contact the clinic."
+        ],
+        "evidence_verified": true,
+        "explanation": "The plan is vague and non-committal ('may be considered'), with no definite management decision documented."
+      },
+      {
+        "standard_id": "S08",
+        "name": "Medication details",
+        "mandatory": false,
+        "status": "not_applicable",
+        "evidence": [
+          "No medication prescribed."
+        ],
+        "evidence_verified": true,
+        "explanation": "No medication was prescribed or changed."
+      },
+      {
+        "standard_id": "S09",
+        "name": "Follow-up / safety-netting",
+        "mandatory": true,
+        "status": "partially_compliant",
+        "evidence": [
+          "Patient advised to contact the clinic.",
+          "Not documented."
+        ],
+        "evidence_verified": true,
+        "explanation": "The follow-up section states 'Not documented'. The only advice, to contact the clinic, does not say when or why to seek further care."
+      },
+      {
+        "standard_id": "S10",
+        "name": "Internal consistency",
+        "mandatory": true,
+        "status": "compliant",
+        "evidence": null,
+        "evidence_verified": null,
+        "explanation": "No material contradictions between sections were identified. The generic 'contact the clinic' advice alongside 'Follow-up: Not documented' is an ambiguity rather than a contradiction."
+      }
+    ],
+    "model": "claude-opus-5-5",
+    "warnings": []
+  }
+]

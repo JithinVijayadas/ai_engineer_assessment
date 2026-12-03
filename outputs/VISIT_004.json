@@ -1,0 +1,120 @@
+{
+  "document_id": "VISIT_004",
+  "source_path": "visit_summaries/VISIT_004.md",
+  "overall_status": "non_compliant",
+  "results": [
+    {
+      "standard_id": "S01",
+      "name": "Chief complaint",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Fever and body aches."
+      ],
+      "evidence_verified": true,
+      "explanation": "The reason for the visit is clearly documented."
+    },
+    {
+      "standard_id": "S02",
+      "name": "History of present illness",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Patient reports fever up to 38.5 °C since yesterday and chills."
+      ],
+      "evidence_verified": true,
+      "explanation": "Onset, severity and associated symptoms are documented. The conflict with the review of systems is addressed under S10."
+    },
+    {
+      "standard_id": "S03",
+      "name": "Relevant medical history",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Asthma."
+      ],
+      "evidence_verified": true,
+      "explanation": "Relevant past medical history is documented."
+    },
+    {
+      "standard_id": "S04",
+      "name": "Allergies",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "No known allergies reported."
+      ],
+      "evidence_verified": true,
+      "explanation": "Allergy status is explicitly documented."
+    },
+    {
+      "standard_id": "S05",
+      "name": "Physical examination",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Temperature 38.2 °C. No respiratory distress noted."
+      ],
+      "evidence_verified": true,
+      "explanation": "Relevant examination findings are documented."
+    },
+    {
+      "standard_id": "S06",
+      "name": "Assessment / diagnosis",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Acute viral syndrome."
+      ],
+      "evidence_verified": true,
+      "explanation": "The clinician's assessment is clearly stated."
+    },
+    {
+      "standard_id": "S07",
+      "name": "Treatment / management plan",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Supportive care and oral fluids."
+      ],
+      "evidence_verified": true,
+      "explanation": "A management plan is documented."
+    },
+    {
+      "standard_id": "S08",
+      "name": "Medication details",
+      "mandatory": false,
+      "status": "not_applicable",
+      "evidence": [
+        "No medication prescribed."
+      ],
+      "evidence_verified": true,
+      "explanation": "No medication was prescribed or changed."
+    },
+    {
+      "standard_id": "S09",
+      "name": "Follow-up / safety-netting",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Follow up with the clinic if symptoms persist beyond three days; seek urgent care for breathing difficulty."
+      ],
+      "evidence_verified": true,
+      "explanation": "Follow-up timing and safety-netting advice are documented."
+    },
+    {
+      "standard_id": "S10",
+      "name": "Internal consistency",
+      "mandatory": true,
+      "status": "non_compliant",
+      "evidence": [
+        "Patient reports fever up to 38.5 °C since yesterday and chills.",
+        "Patient denies fever and chills."
+      ],
+      "evidence_verified": true,
+      "explanation": "The history of present illness says the patient reports fever and chills, but the review of systems says the patient denies them. The examination also records a temperature of 38.2 °C. This is a material contradiction between sections."
+    }
+  ],
+  "model": "claude-opus-5-5",
+  "warnings": []
+}

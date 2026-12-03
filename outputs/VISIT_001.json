@@ -1,0 +1,117 @@
+{
+  "document_id": "VISIT_001",
+  "source_path": "visit_summaries/VISIT_001.md",
+  "overall_status": "compliant",
+  "results": [
+    {
+      "standard_id": "S01",
+      "name": "Chief complaint",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Cough and sore throat for four days."
+      ],
+      "evidence_verified": true,
+      "explanation": "The reason for the visit is clearly documented."
+    },
+    {
+      "standard_id": "S02",
+      "name": "History of present illness",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Dry cough began four days ago, with sore throat and mild fatigue. Symptoms are gradually improving. Patient denies shortness of breath and chest pain."
+      ],
+      "evidence_verified": true,
+      "explanation": "Onset, symptoms, progression and pertinent negatives are documented."
+    },
+    {
+      "standard_id": "S03",
+      "name": "Relevant medical history",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "History of seasonal allergic rhinitis. No prior surgeries reported."
+      ],
+      "evidence_verified": true,
+      "explanation": "Relevant past medical and surgical history is documented."
+    },
+    {
+      "standard_id": "S04",
+      "name": "Allergies",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "No known drug allergies reported."
+      ],
+      "evidence_verified": true,
+      "explanation": "Allergy status is explicitly documented."
+    },
+    {
+      "standard_id": "S05",
+      "name": "Physical examination",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Temperature 37.1 °C. Throat mildly erythematous. Lungs clear to auscultation."
+      ],
+      "evidence_verified": true,
+      "explanation": "Relevant examination findings are documented."
+    },
+    {
+      "standard_id": "S06",
+      "name": "Assessment / diagnosis",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Acute upper respiratory tract infection."
+      ],
+      "evidence_verified": true,
+      "explanation": "The clinician's assessment is clearly stated."
+    },
+    {
+      "standard_id": "S07",
+      "name": "Treatment / management plan",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Supportive care, fluids, and rest. No antibiotic treatment indicated in this visit note."
+      ],
+      "evidence_verified": true,
+      "explanation": "A management plan with advice is documented."
+    },
+    {
+      "standard_id": "S08",
+      "name": "Medication details",
+      "mandatory": false,
+      "status": "not_applicable",
+      "evidence": [
+        "No medication prescribed."
+      ],
+      "evidence_verified": true,
+      "explanation": "No medication was prescribed or changed."
+    },
+    {
+      "standard_id": "S09",
+      "name": "Follow-up / safety-netting",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Return for reassessment if symptoms worsen or do not improve within one week; seek urgent care for breathing difficulty."
+      ],
+      "evidence_verified": true,
+      "explanation": "Follow-up timing and safety-netting advice are documented."
+    },
+    {
+      "standard_id": "S10",
+      "name": "Internal consistency",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": null,
+      "evidence_verified": null,
+      "explanation": "No material contradictions were found between sections; the plan and medication sections are consistent."
+    }
+  ],
+  "model": "claude-opus-5-5",
+  "warnings": []
+}

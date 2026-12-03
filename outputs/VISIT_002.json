@@ -1,0 +1,121 @@
+{
+  "document_id": "VISIT_002",
+  "source_path": "visit_summaries/VISIT_002.md",
+  "overall_status": "non_compliant",
+  "results": [
+    {
+      "standard_id": "S01",
+      "name": "Chief complaint",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Painful urination for two days."
+      ],
+      "evidence_verified": true,
+      "explanation": "The main concern of painful urination is clearly documented."
+    },
+    {
+      "standard_id": "S02",
+      "name": "History of present illness",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Reports burning during urination and increased urinary frequency since yesterday. No flank pain reported."
+      ],
+      "evidence_verified": true,
+      "explanation": "Symptoms, onset and a pertinent negative are documented. The onset wording differs slightly from the chief complaint ('two days' vs 'since yesterday'), which may be minor imprecision."
+    },
+    {
+      "standard_id": "S03",
+      "name": "Relevant medical history",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Type 2 diabetes."
+      ],
+      "evidence_verified": true,
+      "explanation": "Relevant past medical history is documented."
+    },
+    {
+      "standard_id": "S04",
+      "name": "Allergies",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "No known allergies."
+      ],
+      "evidence_verified": true,
+      "explanation": "Allergy status is explicitly documented."
+    },
+    {
+      "standard_id": "S05",
+      "name": "Physical examination",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Abdomen soft and non-tender.",
+        "No costovertebral angle tenderness documented."
+      ],
+      "evidence_verified": true,
+      "explanation": "Relevant examination findings are recorded. The phrase 'No costovertebral angle tenderness documented' is ambiguous about whether this was examined and found absent."
+    },
+    {
+      "standard_id": "S06",
+      "name": "Assessment / diagnosis",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Suspected uncomplicated urinary tract infection."
+      ],
+      "evidence_verified": true,
+      "explanation": "A clear working assessment is documented."
+    },
+    {
+      "standard_id": "S07",
+      "name": "Treatment / management plan",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Urine sample requested for laboratory testing. Start treatment after results are reviewed."
+      ],
+      "evidence_verified": true,
+      "explanation": "A management plan with testing and treatment timing is documented. It conflicts with the medication section; see S10."
+    },
+    {
+      "standard_id": "S08",
+      "name": "Medication details",
+      "mandatory": false,
+      "status": "partially_compliant",
+      "evidence": [
+        "Nitrofurantoin prescribed."
+      ],
+      "evidence_verified": true,
+      "explanation": "The medication name is documented, but dose, route, frequency and duration are missing."
+    },
+    {
+      "standard_id": "S09",
+      "name": "Follow-up / safety-netting",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Clinic will contact the patient with test results. Seek care sooner if fever, vomiting, or worsening pain develops."
+      ],
+      "evidence_verified": true,
+      "explanation": "Follow-up arrangements and safety-netting advice are documented."
+    },
+    {
+      "standard_id": "S10",
+      "name": "Internal consistency",
+      "mandatory": true,
+      "status": "non_compliant",
+      "evidence": [
+        "Start treatment after results are reviewed.",
+        "Nitrofurantoin prescribed."
+      ],
+      "evidence_verified": true,
+      "explanation": "The plan says to start treatment only after results are reviewed. The medication section states nitrofurantoin has already been prescribed. It is unclear whether treatment was started at this visit."
+    }
+  ],
+  "model": "claude-opus-5-5",
+  "warnings": []
+}

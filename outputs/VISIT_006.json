@@ -1,0 +1,120 @@
+{
+  "document_id": "VISIT_006",
+  "source_path": "visit_summaries/VISIT_006.md",
+  "overall_status": "non_compliant",
+  "results": [
+    {
+      "standard_id": "S01",
+      "name": "Chief complaint",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Intermittent lower back discomfort for three weeks."
+      ],
+      "evidence_verified": true,
+      "explanation": "The main concern is clearly documented."
+    },
+    {
+      "standard_id": "S02",
+      "name": "History of present illness",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Dull lower back discomfort, worse after prolonged sitting. No leg weakness reported.",
+        "Intermittent lower back discomfort for three weeks."
+      ],
+      "evidence_verified": true,
+      "explanation": "The history documents duration, character, an aggravating factor and a relevant negative."
+    },
+    {
+      "standard_id": "S03",
+      "name": "Relevant medical history",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "No relevant medical history reported."
+      ],
+      "evidence_verified": true,
+      "explanation": "The note explicitly states that no relevant history was reported."
+    },
+    {
+      "standard_id": "S04",
+      "name": "Allergies",
+      "mandatory": true,
+      "status": "non_compliant",
+      "evidence": [
+        "Allergy status not recorded."
+      ],
+      "evidence_verified": true,
+      "explanation": "The note explicitly states that allergy status was not recorded."
+    },
+    {
+      "standard_id": "S05",
+      "name": "Physical examination",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Examination deferred; patient was unable to remain for the examination."
+      ],
+      "evidence_verified": true,
+      "explanation": "The note explicitly states that the examination was deferred and gives a reason."
+    },
+    {
+      "standard_id": "S06",
+      "name": "Assessment / diagnosis",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Mechanical lower back pain is considered."
+      ],
+      "evidence_verified": true,
+      "explanation": "A working assessment is documented, although it is phrased tentatively."
+    },
+    {
+      "standard_id": "S07",
+      "name": "Treatment / management plan",
+      "mandatory": true,
+      "status": "partially_compliant",
+      "evidence": [
+        "Imaging may be considered.",
+        "Patient advised to contact the clinic."
+      ],
+      "evidence_verified": true,
+      "explanation": "The plan is vague and non-committal ('may be considered'), with no definite management decision documented."
+    },
+    {
+      "standard_id": "S08",
+      "name": "Medication details",
+      "mandatory": false,
+      "status": "not_applicable",
+      "evidence": [
+        "No medication prescribed."
+      ],
+      "evidence_verified": true,
+      "explanation": "No medication was prescribed or changed."
+    },
+    {
+      "standard_id": "S09",
+      "name": "Follow-up / safety-netting",
+      "mandatory": true,
+      "status": "partially_compliant",
+      "evidence": [
+        "Patient advised to contact the clinic.",
+        "Not documented."
+      ],
+      "evidence_verified": true,
+      "explanation": "The follow-up section states 'Not documented'. The only advice, to contact the clinic, does not say when or why to seek further care."
+    },
+    {
+      "standard_id": "S10",
+      "name": "Internal consistency",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": null,
+      "evidence_verified": null,
+      "explanation": "No material contradictions between sections were identified. The generic 'contact the clinic' advice alongside 'Follow-up: Not documented' is an ambiguity rather than a contradiction."
+    }
+  ],
+  "model": "claude-opus-5-5",
+  "warnings": []
+}

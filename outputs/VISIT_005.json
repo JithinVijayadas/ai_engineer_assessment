@@ -1,0 +1,117 @@
+{
+  "document_id": "VISIT_005",
+  "source_path": "visit_summaries/VISIT_005.md",
+  "overall_status": "compliant",
+  "results": [
+    {
+      "standard_id": "S01",
+      "name": "Chief complaint",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Review of a skin rash on the left forearm."
+      ],
+      "evidence_verified": true,
+      "explanation": "The reason for the visit is clearly documented."
+    },
+    {
+      "standard_id": "S02",
+      "name": "History of present illness",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Rash appeared five days ago after gardening. It is mildly itchy and has not spread. No fever."
+      ],
+      "evidence_verified": true,
+      "explanation": "The history documents onset, duration, a likely trigger, symptoms, progression and a pertinent negative."
+    },
+    {
+      "standard_id": "S03",
+      "name": "Relevant medical history",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Patient reports no significant medical or surgical history."
+      ],
+      "evidence_verified": true,
+      "explanation": "There is an explicit statement that no relevant history was reported."
+    },
+    {
+      "standard_id": "S04",
+      "name": "Allergies",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "No known allergies reported."
+      ],
+      "evidence_verified": true,
+      "explanation": "Allergy status is explicitly documented."
+    },
+    {
+      "standard_id": "S05",
+      "name": "Physical examination",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "A small, localized red patch is present on the left forearm. No discharge or surrounding swelling."
+      ],
+      "evidence_verified": true,
+      "explanation": "Relevant examination findings are documented."
+    },
+    {
+      "standard_id": "S06",
+      "name": "Assessment / diagnosis",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Localized contact dermatitis."
+      ],
+      "evidence_verified": true,
+      "explanation": "A clear assessment is documented under the Impression heading."
+    },
+    {
+      "standard_id": "S07",
+      "name": "Treatment / management plan",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Avoid the suspected trigger; use a cool compress. No prescription issued."
+      ],
+      "evidence_verified": true,
+      "explanation": "The management plan includes advice and clearly states that no prescription was issued."
+    },
+    {
+      "standard_id": "S08",
+      "name": "Medication details",
+      "mandatory": false,
+      "status": "not_applicable",
+      "evidence": [
+        "No prescription issued."
+      ],
+      "evidence_verified": true,
+      "explanation": "No medication was prescribed or changed."
+    },
+    {
+      "standard_id": "S09",
+      "name": "Follow-up / safety-netting",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Arrange a review if the rash spreads or has not improved in seven days."
+      ],
+      "evidence_verified": true,
+      "explanation": "Safety-netting advice with specific triggers and a timeframe is documented."
+    },
+    {
+      "standard_id": "S10",
+      "name": "Internal consistency",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": null,
+      "evidence_verified": null,
+      "explanation": "No material contradictions between sections were identified."
+    }
+  ],
+  "model": "claude-opus-5-5",
+  "warnings": []
+}

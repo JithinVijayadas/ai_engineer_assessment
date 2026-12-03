@@ -1,0 +1,107 @@
+{
+  "document_id": "VISIT_003",
+  "source_path": "visit_summaries/VISIT_003.md",
+  "overall_status": "non_compliant",
+  "results": [
+    {
+      "standard_id": "S01",
+      "name": "Chief complaint",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Headache."
+      ],
+      "evidence_verified": true,
+      "explanation": "The chief complaint of headache is documented."
+    },
+    {
+      "standard_id": "S02",
+      "name": "History of present illness",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Headache started this morning. Patient describes a mild pressure-like sensation."
+      ],
+      "evidence_verified": true,
+      "explanation": "Onset and character of the headache are documented, which is an adequate history for this presentation."
+    },
+    {
+      "standard_id": "S03",
+      "name": "Relevant medical history",
+      "mandatory": true,
+      "status": "non_compliant",
+      "evidence": null,
+      "evidence_verified": null,
+      "explanation": "No past medical or surgical history is documented, and there is no statement that no relevant history was reported."
+    },
+    {
+      "standard_id": "S04",
+      "name": "Allergies",
+      "mandatory": true,
+      "status": "non_compliant",
+      "evidence": null,
+      "evidence_verified": null,
+      "explanation": "Allergy status is not documented."
+    },
+    {
+      "standard_id": "S05",
+      "name": "Physical examination",
+      "mandatory": true,
+      "status": "non_compliant",
+      "evidence": null,
+      "evidence_verified": null,
+      "explanation": "No examination findings are documented, and there is no statement that an examination was not performed or why."
+    },
+    {
+      "standard_id": "S06",
+      "name": "Assessment / diagnosis",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Headache, unspecified."
+      ],
+      "evidence_verified": true,
+      "explanation": "An assessment is clearly documented."
+    },
+    {
+      "standard_id": "S07",
+      "name": "Treatment / management plan",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": [
+        "Encourage hydration and rest."
+      ],
+      "evidence_verified": true,
+      "explanation": "A management plan of hydration and rest is documented."
+    },
+    {
+      "standard_id": "S08",
+      "name": "Medication details",
+      "mandatory": false,
+      "status": "not_applicable",
+      "evidence": null,
+      "evidence_verified": null,
+      "explanation": "No medication is prescribed or changed."
+    },
+    {
+      "standard_id": "S09",
+      "name": "Follow-up / safety-netting",
+      "mandatory": true,
+      "status": "non_compliant",
+      "evidence": null,
+      "evidence_verified": null,
+      "explanation": "No follow-up arrangements or safety-netting advice are documented, and there is no statement that follow-up is not required."
+    },
+    {
+      "standard_id": "S10",
+      "name": "Internal consistency",
+      "mandatory": true,
+      "status": "compliant",
+      "evidence": null,
+      "evidence_verified": null,
+      "explanation": "No material contradictions between sections were identified."
+    }
+  ],
+  "model": "claude-opus-5-5",
+  "warnings": []
+}
